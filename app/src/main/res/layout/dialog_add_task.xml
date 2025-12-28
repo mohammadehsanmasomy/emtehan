@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter task title"
+        android:inputType="textCapSentences"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Priority:"
+        android:layout_marginTop="16dp"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <!-- استفاده از RadioGroup به جای Spinner -->
+    <RadioGroup
+        android:id="@+id/radioGroupPriority"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center">
+
+        <!-- دکمه High -->
+        <RadioButton
+            android:id="@+id/rbHigh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="High"
+            android:textStyle="bold"
+            android:textColor="@color/priority_high"
+            android:buttonTint="@color/priority_high"
+            android:layout_marginEnd="20dp"/>
+
+        <!-- دکمه Medium -->
+        <RadioButton
+            android:id="@+id/rbMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Medium"
+            android:checked="true"
+            android:textStyle="bold"
+            android:textColor="@color/priority_medium"
+            android:buttonTint="@color/priority_medium"
+            android:layout_marginEnd="20dp"/>
+
+        <!-- دکمه Low -->
+        <RadioButton
+            android:id="@+id/rbLow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Low"
+            android:textStyle="bold"
+            android:textColor="@color/priority_low"
+            android:buttonTint="@color/priority_low"/>
+
+    </RadioGroup>
+</LinearLayout>
